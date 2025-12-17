@@ -1,0 +1,33 @@
+{% extends 'base.html' %}
+{% block content %}
+    <h3 class="text-center"> hello</h3>
+    <div class="card">
+  <div class="card-header">
+  </div>
+  <div class="card-body">
+    <h5 class="card-title">کلاس 9/1</h5>
+    <p class="card-text">برای مدیریت حضور و غیاب این کلاس کلیک کنید</p>
+    <a href="{% url 'RollCall:class_detail' class_room_1.class_name %}" class="btn btn-dark">حضور و غیاب</a>
+  </div>
+</div>
+    <div class="card">
+  <div class="card-header">
+
+  </div>
+  <div class="card-body">
+    <h5 class="card-title">کلاس 9/2</h5>
+    <p class="card-text">برای مدیریت حضور و غیاب این کلاس کلیک کنید</p>
+    <a href="{% url 'RollCall:class_detail' class_room_2.class_name  %}" class="btn btn-dark">حضور و غیاب</a>
+  </div>
+</div>
+    <div class="card">
+  <div class="card-header">
+
+  </div>
+  <div class="card-body">
+    <h5 class="card-title">کلاس 9/3</h5>
+    <p class="card-text">برای مدیریت حضور و غیاب این کلاس کلیک کنید</p>
+    <a href="{% url 'RollCall:class_detail' class_room_3.class_name  %}" class="btn btn-dark">حضور و غیاب</a>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,22 @@
+{% extends 'base.html' %}
+{% block content %}
+   <div class="row">
+    {% for attendance in attendances %}
+        <div class="col-md-4 mb-3">
+            <div class="card shadow-sm">
+                <div class="card-body text-center">
+                    <h5 class="card-title">📅 {{ attendance.date }}</h5>
+                    <a href="{% url 'RollCall:rollcall_detail' attendance.class_name attendance.date %}"
+                       class="btn btn-outline-primary btn-sm mt-2">
+                        مشاهده غایبان
+                    </a>
+                </div>
+            </div>
+        </div>
+    {% endfor %}
+</div>
+
+    <div class="d-grid gap-2">
+         <a href="{% url 'RollCall:create_rollcall' classes.class_name %}" class="btn btn-dark" type="button">حضور و غیاب جدید</a>
+    </div>
+{% endblock %}

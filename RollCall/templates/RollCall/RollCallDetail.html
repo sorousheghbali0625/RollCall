@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block content %}
+    {% if absents %}
+    <ul>
+        {% for item in absents %}
+            <li>{{ item.student.first_name }} {{ item.student.last_name }}</li>
+        {% endfor %}
+    </ul>
+{% else %}
+    <p class="text-success">همه‌ی دانش‌آموزان حاضر هستند ✅</p>
+{% endif %}
+
+{% endblock %}
